@@ -3,7 +3,7 @@ title: "Η Δύναμη της Ευθύνης: Ποιος κρατάει το τ
 slug: i-dynami-tis-efthynis
 date: 2026-11-19
 excerpt: Η μεταφορά ευθύνης σε άλλους-άλλα ο Ρόλος του Life Coach
-cover: https://raw.githubusercontent.com/Panagiota-Tsitonaki/site-content/main/images/1796055229704.webp
+cover: https://raw.githubusercontent.com/Panagiota-Tsitonaki/site-content/main/images/1796056699522.png
 coverAlt: η Παναγιώτα Τσιτωνάκη μπροστά στο υπέροχο ηλιοβασίλεμα
 draft: false
 ---
