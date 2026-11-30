@@ -3,8 +3,8 @@ title: "Η Δύναμη της Ευθύνης: Ποιος κρατάει το τ
 slug: i-dynami-tis-efthynis
 date: 2026-11-19
 excerpt: Η μεταφορά ευθύνης σε άλλους-άλλα ο Ρόλος του Life Coach
-cover: https://raw.githubusercontent.com/Panagiota-Tsitonaki/site-content/main/images/img_20240204_165513.jpg
-coverAlt: ένας πλακόστρωτος δρόμος με χιόνια
+cover: https://raw.githubusercontent.com/Panagiota-Tsitonaki/site-content/main/images/1796055229704.webp
+coverAlt: η Παναγιώτα Τσιτωνάκη μπροστά στο υπέροχο ηλιοβασίλεμα
 draft: false
 ---
 Στην κοινωνία μας υπάρχει μια πολύ συχνή συνήθεια: να μεταφέρουμε την ευθύνη για όσα μας συμβαίνουν σε τρίτους. Συχνά το βάρος της ευθύνης μάς τρομάζει. Έτσι, αυτο-εγκλωβιζόμαστε σε μια «φυλακή» περιοριστικών πεποιθήσεων, επαναλαμβάνοντας δικαιολογίες όπως:
