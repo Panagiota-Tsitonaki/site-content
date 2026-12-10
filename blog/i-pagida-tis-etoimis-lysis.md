@@ -44,7 +44,7 @@ draft: false
 
   > **"Δε ζυγιάζω, δε μετρώ, δε βολεύομαι! Ακολουθώ το βαθύ μου χτυποκάρδι" Νίκος Καζαντζάκης**
 
-![](https://raw.githubusercontent.com/Panagiota-Tsitonaki/site-content/main/images/img_20230625_105914.jpg)
+![](https://raw.githubusercontent.com/Panagiota-Tsitonaki/site-content/main/images/αρχείο-λήψης.jfif)
 
 ## Η Επιστήμη πίσω από το Coaching
 
