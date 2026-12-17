@@ -12,7 +12,7 @@ heroImage: https://raw.githubusercontent.com/Panagiota-Tsitonaki/site-content/ma
 heroImageAlt: Μία φωτογραφία της Παναγιώτας Τσιτωνάκη που χαμογελάει με αισιοδοξία
 email: giotat2012@gmail.com
 phone: +30 6948268454
-bookingUrl: ""
+bookingUrl: https://calendly.com/giotat2012
 socials:
   - platform: instagram
     url: https://www.instagram.com/giotatsitonaki
@@ -21,6 +21,4 @@ socials:
   - platform: linkedin
     url: https://www.linkedin.com/in/giota-tsitonaki-067046416
 ---
-Στείλε μου email με το όνομά σου και τα στοιχεία σου στο [giotat2012@gmail.com](mailto:giotat2012@gmail.com) και εγώ θα επικοινωνήσω σύντομα μαζί σου. 
-
-Εναλλακτικά, πάρε με τηλέφωνο στο [+30 6948268454](tel:+306948268454)  για να κλείσουμε το πρώτο ραντεβού μας.
+Εναλλακτικά, πάρε με τηλέφωνο στο [+30 6948268454](tel:+306948268454)  για να κλείσουμε το πρώτο δωρεάν ραντεβού μας για τη γνωριμία μας.
